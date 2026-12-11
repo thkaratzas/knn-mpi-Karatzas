@@ -67,3 +67,33 @@ void knn_block(const double *Q, const double *qn, int64_t mq, int64_t qfirst,
         }
     }
 }
+void knn_block_sym(const double *Q, const double *qn, int64_t mq, int64_t qfirst,
+                   const double *C, const double *cn, int64_t mc, int64_t cfirst,
+                   int64_t d, double *bd, int64_t *bi, double *G)
+{
+    for (int64_t a0 = 0; a0 < mq; a0 += TQ) {
+        int64_t tq = (mq - a0 < TQ) ? mq - a0 : TQ;
+
+        for (int64_t b0 = 0; b0 < mc; b0 += TC) {
+            int64_t tc = (mc - b0 < TC) ? mc - b0 : TC;
+
+            cblas_dgemm(CblasColMajor, CblasTrans, CblasNoTrans,
+                        tc, tq, d, 1.0, C + b0 * d, d, Q + a0 * d, d,
+                        0.0, G, tc);
+
+            for (int64_t a = 0; a < tq; a++) {
+                int64_t i = qfirst + a0 + a;
+                double *g = G + a * tc;
+
+                for (int64_t b = 0; b < tc; b++) {
+                    int64_t j = cfirst + b0 + b;
+                    double dist = qn[a0 + a] + cn[b0 + b] - 2.0 * g[b];
+                    if (dist < 0)
+                        dist = 0;
+                    insert(bd + i * K, bi + i * K, dist, j);   /* j for i */
+                    insert(bd + j * K, bi + j * K, dist, i);   /* i for j */
+                }
+            }
+        }
+    }
+}
