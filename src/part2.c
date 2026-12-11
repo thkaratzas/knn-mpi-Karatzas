@@ -117,7 +117,9 @@ int main(int argc, char **argv)
         } else if (!(p % 2 == 0 && s == S && rank >= S)) {
             /* for even p, the pair at distance p/2 is done by the lower rank */
             sq_norms(cur, mc, d, cn);
-            knn_block_sym(X, qn, m, first, cur, cn, mc, cfirst, d, bd, bi, G);
+            knn_block_sym(X, qn, m, first, cur, cn, mc, cfirst, d,
+                          bd + first * K, bi + first * K,
+                          bd + cfirst * K, bi + cfirst * K, G);
         }
 
         if (comm_now) {                          /* wait late */

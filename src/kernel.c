@@ -69,7 +69,8 @@ void knn_block(const double *Q, const double *qn, int64_t mq, int64_t qfirst,
 }
 void knn_block_sym(const double *Q, const double *qn, int64_t mq, int64_t qfirst,
                    const double *C, const double *cn, int64_t mc, int64_t cfirst,
-                   int64_t d, double *bd, int64_t *bi, double *G)
+                   int64_t d, double *qd, int64_t *qi, double *cd, int64_t *ci,
+                   double *G)
 {
     for (int64_t a0 = 0; a0 < mq; a0 += TQ) {
         int64_t tq = (mq - a0 < TQ) ? mq - a0 : TQ;
@@ -90,8 +91,8 @@ void knn_block_sym(const double *Q, const double *qn, int64_t mq, int64_t qfirst
                     double dist = qn[a0 + a] + cn[b0 + b] - 2.0 * g[b];
                     if (dist < 0)
                         dist = 0;
-                    insert(bd + i * K, bi + i * K, dist, j);   /* j for i */
-                    insert(bd + j * K, bi + j * K, dist, i);   /* i for j */
+                    insert(qd + (a0 + a) * K, qi + (a0 + a) * K, dist, j);   /* j for i */
+                    insert(cd + (b0 + b) * K, ci + (b0 + b) * K, dist, i);   /* i for j */
                 }
             }
         }

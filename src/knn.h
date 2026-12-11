@@ -18,11 +18,13 @@ void knn_init(int64_t m, double *bd, int64_t *bi);
 void knn_block(const double *Q, const double *qn, int64_t mq, int64_t qfirst,
                const double *C, const double *cn, int64_t mc, int64_t cfirst,
                int64_t d, double *bd, int64_t *bi, double *G);
+
 /* Like knn_block, for two different blocks, and each distance is used twice:
- * candidate j goes to the list of query i, and query i to the list of j.
- * bd and bi hold the lists of ALL n points, by global index. */
+ * candidate j goes to the list of query i (qd, qi: the mq query lists), and
+ * query i goes to the list of candidate j (cd, ci: the mc candidate lists). */
 void knn_block_sym(const double *Q, const double *qn, int64_t mq, int64_t qfirst,
                    const double *C, const double *cn, int64_t mc, int64_t cfirst,
-                   int64_t d, double *bd, int64_t *bi, double *G);
+                   int64_t d, double *qd, int64_t *qi, double *cd, int64_t *ci,
+                   double *G);
 
 #endif
