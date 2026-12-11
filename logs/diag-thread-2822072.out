@@ -1,0 +1,14 @@
+job 2822072 on cn[10,12]
+--- cores of each task
+task 0 on cn10.it.auth.gr: cores  0,2
+task 3 on cn10.it.auth.gr: cores  8,10
+task 4 on cn10.it.auth.gr: cores  12,14
+task 2 on cn10.it.auth.gr: cores  4,6
+task 1 on cn10.it.auth.gr: cores  15,17
+task 5 on cn12.it.auth.gr: cores  8,10
+task 6 on cn12.it.auth.gr: cores  17,19
+--- thread off
+csv,2822072,1,personal,1,7,0,0.498,both
+--- thread on (limit 2 minutes)
+csv,2822072,2,personal,1,7,1,0.496,both
+exit code 0   (124 = stopped by timeout)

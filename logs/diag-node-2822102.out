@@ -1,0 +1,10 @@
+job 2822102 on cn1
+--- thread off, mnist
+csv,2822102,0,mnist,1,4,0,67.128,both
+exit code 0
+--- thread on, personal n=20000 (small messages)
+csv,2822102,1,personal,1,4,1,0.765,both
+exit code 0
+--- thread on, mnist (large messages)
+csv,2822102,2,mnist,1,4,1,66.960,both
+exit code 0

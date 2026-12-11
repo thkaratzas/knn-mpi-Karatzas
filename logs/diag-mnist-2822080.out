@@ -1,0 +1,13 @@
+job 2822080 on cn[1,10,12]
+CPU(s):                                  20
+Model name:                              Intel(R) Xeon(R) CPU E5-2630 v4 @ 2.20GHz
+CPU(s) scaling MHz:                      84%
+--- thread off, both
+csv,2822080,0,mnist,1,8,0,36.092,both
+exit code 0
+--- thread on, compute only
+csv,2822080,1,mnist,1,8,1,36.024,compute
+exit code 0
+--- thread on, both
+csv,2822080,2,mnist,1,8,1,35.242,both
+exit code 0
