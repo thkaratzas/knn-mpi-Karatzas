@@ -124,8 +124,8 @@ int main(int argc, char **argv)
         const char *job  = getenv("SLURM_JOB_ID");
         const char *step = getenv("SLURM_STEP_ID");
         const char *thr  = getenv("MPIR_CVAR_ASYNC_PROGRESS");
-        printf("csv,%s,%s,%s,1,%d,%s,%.3f,%s\n", job ? job : "-", step ? step : "-",
-               data, p, thr ? thr : "0", total, mode);
+        printf("csv,%s,%s,%s,1,%d,%s,%.3f,%s,%dx%d\n", job ? job : "-", step ? step : "-",
+               data, p, thr ? thr : "0", total, mode, TQ, TC);
         if (provided < MPI_THREAD_MULTIPLE)
             printf("note: MPI gave thread level %d\n", provided);
         if (out && do_comp && do_comm) {

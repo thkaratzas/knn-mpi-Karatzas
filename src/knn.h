@@ -4,10 +4,10 @@
 
 #define K  10      /* neighbors per point */
 #ifndef TQ
-#define TQ 512     /* tile: queries   (or -DTQ=... when compiling) */
+#define TQ 256     /* tile: queries   (or -DTQ=... when compiling) */
 #endif
 #ifndef TC
-#define TC 2048    /* tile: candidates (or -DTC=... when compiling) */
+#define TC 1024    /* tile: candidates (or -DTC=... when compiling) */
 #endif
 
 /* squared norm of each of the m points of X (d x m, point i at X[i*d]) */

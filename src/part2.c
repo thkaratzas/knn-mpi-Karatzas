@@ -157,8 +157,8 @@ int main(int argc, char **argv)
         const char *job  = getenv("SLURM_JOB_ID");
         const char *step = getenv("SLURM_STEP_ID");
         const char *thr  = getenv("MPIR_CVAR_ASYNC_PROGRESS");
-        printf("csv,%s,%s,%s,2,%d,%s,%.3f,both\n", job ? job : "-", step ? step : "-",
-               data, p, thr ? thr : "0", total);
+        printf("csv,%s,%s,%s,2,%d,%s,%.3f,both,%dx%d\n", job ? job : "-", step ? step : "-",
+               data, p, thr ? thr : "0", total, TQ, TC);
         if (out) {
             double  *all_d = malloc(sizeof(double) * n * K);
             int64_t *all_i = malloc(sizeof(int64_t) * n * K);
