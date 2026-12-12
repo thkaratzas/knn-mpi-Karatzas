@@ -1,0 +1,9 @@
+--- personal: part 1 vs part 2, part 1 vs part 3
+5242880 neighbors: max relative distance difference 0.00e+00, different indices 0
+5242880 neighbors: max relative distance difference 0.00e+00, different indices 0
+--- mnist: part 1 vs part 2, part 1 vs part 3
+700000 neighbors: max relative distance difference 0.00e+00, different indices 14
+700000 neighbors: max relative distance difference 0.00e+00, different indices 0
+--- sift1m: part 1 vs part 2, part 1 vs part 3
+10000000 neighbors: max relative distance difference 0.00e+00, different indices 60812
+10000000 neighbors: max relative distance difference 0.00e+00, different indices 100306
