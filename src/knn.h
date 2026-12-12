@@ -3,8 +3,12 @@
 #include <stdint.h>
 
 #define K  10      /* neighbors per point */
-#define TQ 512     /* tile: queries   */
-#define TC 2048    /* tile: candidates */
+#ifndef TQ
+#define TQ 512     /* tile: queries   (or -DTQ=... when compiling) */
+#endif
+#ifndef TC
+#define TC 2048    /* tile: candidates (or -DTC=... when compiling) */
+#endif
 
 /* squared norm of each of the m points of X (d x m, point i at X[i*d]) */
 void sq_norms(const double *X, int64_t m, int64_t d, double *norm);
