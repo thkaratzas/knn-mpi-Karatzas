@@ -3,3 +3,4 @@ starter/readdata
 *.out
 *.mat
 bin/
+.venv/
