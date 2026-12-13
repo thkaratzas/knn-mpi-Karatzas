@@ -4,3 +4,4 @@ starter/readdata
 *.mat
 bin/
 .venv/
+.DS_Store
