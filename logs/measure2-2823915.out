@@ -1,0 +1,79 @@
+job 2823915 on cn43
+csv,2823915,0,personal,1,64,1,31.341,both,256x1024
+wrote /scratch/k/karatzasa/knn/knn-personal-part1.mat
+csv,2823915,1,personal,2,64,1,20.618,both,256x1024
+wrote /scratch/k/karatzasa/knn/knn-personal-part2.mat
+csv,2823915,2,personal,3,64,1,20.369,both,256x1024
+wrote /scratch/k/karatzasa/knn/knn-personal-part3.mat
+csv,2823915,3,mnist,1,64,1,4.764,both,256x1024
+wrote /scratch/k/karatzasa/knn/knn-mnist-part1.mat
+csv,2823915,4,mnist,2,64,1,2.615,both,256x1024
+wrote /scratch/k/karatzasa/knn/knn-mnist-part2.mat
+csv,2823915,5,mnist,3,64,1,2.659,both,256x1024
+wrote /scratch/k/karatzasa/knn/knn-mnist-part3.mat
+csv,2823915,6,personal,1,64,1,31.043,compute,256x1024
+csv,2823915,7,personal,1,64,1,1.294,comm,256x1024
+csv,2823915,8,personal,1,64,0,27.750,both,256x1024
+csv,2823915,9,personal,1,128,0,18.135,both,256x1024
+csv,2823915,10,personal,3,64,1,20.420,both,256x1024
+csv,2823915,11,personal,3,64,1,20.310,both,256x1024
+csv,2823915,12,personal,3,64,1,20.291,both,256x1024
+csv,2823915,13,personal,3,64,1,20.341,both,256x1024
+csv,2823915,14,personal,3,64,1,20.298,both,256x1024
+csv,2823915,15,personal,1,8,1,199.150,both,256x1024
+csv,2823915,16,personal,2,8,1,147.464,both,256x1024
+csv,2823915,17,personal,3,8,1,147.278,both,256x1024
+csv,2823915,18,personal,1,16,1,99.869,both,256x1024
+csv,2823915,19,personal,2,16,1,68.464,both,256x1024
+csv,2823915,20,personal,3,16,1,68.025,both,256x1024
+csv,2823915,21,personal,1,32,1,53.004,both,256x1024
+csv,2823915,22,personal,2,32,1,35.119,both,256x1024
+csv,2823915,23,personal,3,32,1,34.952,both,256x1024
+csv,2823915,24,sift1m,1,64,1,176.646,both,256x1024
+wrote /scratch/k/karatzasa/knn/knn-sift1m-part1.mat
+csv,2823915,25,sift1m,2,64,1,105.448,both,256x1024
+wrote /scratch/k/karatzasa/knn/knn-sift1m-part2.mat
+csv,2823915,26,sift1m,3,64,1,105.115,both,256x1024
+wrote /scratch/k/karatzasa/knn/knn-sift1m-part3.mat
+csv,2823915,27,gist1m,3,64,1,564.096,both,256x1024
+wrote /scratch/k/karatzasa/knn/knn-gist1m-part3.mat
+csv,2823915,28,mnist,3,128,0,2.790,both,256x1024
+csv,2823915,29,personal,3,128,0,12.000,both,256x1024
+csv,2823915,30,sift1m,3,128,0,62.129,both,256x1024
+csv,2823915,31,gist1m,3,128,0,460.835,both,256x1024
+          JobID   NTasks  AllocCPUS    Elapsed     MaxRSS      State 
+--------------- -------- ---------- ---------- ---------- ---------- 
+        2823915                 128   00:46:03               RUNNING 
+  2823915.batch        1        128   00:46:03               RUNNING 
+      2823915.0       64        128   00:00:36     93488K  COMPLETED 
+      2823915.1       64        128   00:00:26    417136K  COMPLETED 
+      2823915.2       64        128   00:00:25     96696K  COMPLETED 
+      2823915.3       64        128   00:00:10    105856K  COMPLETED 
+      2823915.4       64        128   00:00:07    140452K  COMPLETED 
+      2823915.5       64        128   00:00:08    106268K  COMPLETED 
+      2823915.6       64        128   00:00:35     87748K  COMPLETED 
+      2823915.7       64        128   00:00:06     87168K  COMPLETED 
+      2823915.8       64        128   00:00:33     92252K  COMPLETED 
+      2823915.9      128        128   00:00:26     92060K  COMPLETED 
+     2823915.10       64        128   00:00:25     95932K  COMPLETED 
+     2823915.11       64        128   00:00:25     96688K  COMPLETED 
+     2823915.12       64        128   00:00:25     95784K  COMPLETED 
+     2823915.13       64        128   00:00:25     95636K  COMPLETED 
+     2823915.14       64        128   00:00:25     95924K  COMPLETED 
+     2823915.15        8         16   00:03:20    281376K  COMPLETED 
+     2823915.16        8         16   00:02:29    485064K  COMPLETED 
+     2823915.17        8         16   00:02:28    316376K  COMPLETED 
+     2823915.18       16         32   00:01:41    238928K  COMPLETED 
+     2823915.19       16         32   00:01:10    436772K  COMPLETED 
+     2823915.20       16         32   00:01:09    252284K  COMPLETED 
+     2823915.21       32         64   00:00:56    171540K  COMPLETED 
+     2823915.22       32         64   00:00:38    412652K  COMPLETED 
+     2823915.23       32         64   00:00:38    178520K  COMPLETED 
+     2823915.24       64        128   00:03:03    447728K  COMPLETED 
+     2823915.25       64        128   00:01:51    600616K  COMPLETED 
+     2823915.26       64        128   00:01:50    455272K  COMPLETED 
+     2823915.27       64        128   00:09:33    604784K  COMPLETED 
+     2823915.28      128        128   00:00:12    100884K  COMPLETED 
+     2823915.29      128        128   00:00:20     93080K  COMPLETED 
+     2823915.30      128        128   00:01:11    238936K  COMPLETED 
+     2823915.31      128        128   00:07:54    346460K  COMPLETED 

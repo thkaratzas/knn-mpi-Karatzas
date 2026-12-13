@@ -1,0 +1,12 @@
+csv,2823913,0,personal,1,7,1,0.503,both,256x1024
+wrote /scratch/k/karatzasa/c1.mat
+csv,2823913,1,personal,2,7,1,0.348,both,256x1024
+wrote /scratch/k/karatzasa/c2.mat
+csv,2823913,2,personal,3,7,1,0.338,both,256x1024
+wrote /scratch/k/karatzasa/c3.mat
+srun: warning: can't run 1 processes on 2 nodes, setting nnodes to 1
+200000 neighbors: max relative distance difference 2.14e-15, different indices 0
+srun: warning: can't run 1 processes on 2 nodes, setting nnodes to 1
+200000 neighbors: max relative distance difference 1.36e-15, different indices 0
+srun: warning: can't run 1 processes on 2 nodes, setting nnodes to 1
+200000 neighbors: max relative distance difference 1.36e-15, different indices 0

@@ -1,0 +1,25 @@
+job 2823510 on cn34
+--- tiles 512x2048
+csv,2823510,0,personal,1,64,1,34.314,both
+csv,2823510,1,personal,1,128,0,78.366,both
+--- tiles 256x1024
+csv,2823510,2,personal,1,64,1,31.310,both
+csv,2823510,3,personal,1,128,0,18.110,both
+--- tiles 128x512
+csv,2823510,4,personal,1,64,1,31.855,both
+csv,2823510,5,personal,1,128,0,17.867,both
+--- memory of parts 2 and 3, 64 x 2
+csv,2823510,6,personal,2,64,1,23.048,both
+csv,2823510,7,personal,3,64,1,22.988,both
+          JobID   NTasks  AllocCPUS    Elapsed     MaxRSS      State 
+--------------- -------- ---------- ---------- ---------- ---------- 
+        2823510                 128   00:05:11               RUNNING 
+  2823510.batch        1        128   00:05:11               RUNNING 
+      2823510.0       64        128   00:00:40    154896K  COMPLETED 
+      2823510.1      128        128   00:01:27    145132K  COMPLETED 
+      2823510.2       64        128   00:00:36     93268K  COMPLETED 
+      2823510.3      128        128   00:00:27     92064K  COMPLETED 
+      2823510.4       64        128   00:00:36    170728K  COMPLETED 
+      2823510.5      128        128   00:00:27     90520K  COMPLETED 
+      2823510.6       64        128   00:00:27    341288K  COMPLETED 
+      2823510.7       64        128   00:00:28    143560K  COMPLETED 
